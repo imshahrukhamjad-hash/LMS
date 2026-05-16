@@ -1,0 +1,1 @@
+const mongoose = require('mongoose'); mongoose.connect('mongodb://localhost:27017/lms').then(async () => { const LiveClass = require('./modules/liveClass/model'); const res = await LiveClass.find().sort({_id:-1}).limit(1); console.log(JSON.stringify(res, null, 2)); process.exit(0); });
